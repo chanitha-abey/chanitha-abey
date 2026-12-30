@@ -1,5 +1,5 @@
 {
-  "name": "chanithaabey-profile",
+  "name": "chanitha-abey-profile",
   "private": true,
   "type": "module",
   "description": "Builds the SVG pictures of the GitHub profile README from content.json.",

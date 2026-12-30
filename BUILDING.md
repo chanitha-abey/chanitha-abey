@@ -84,7 +84,7 @@ The repository needs write access for the Action: Settings > Actions > General
 
 "Contributions in 2026" counts from 1 January; the ledger's figure counts the
 last 365 days. Merged pull requests are those in repositories not owned by the
-profile (`author:ChanithaAbey is:pr is:merged -user:ChanithaAbey`). Stars are
+profile (`author:chanitha-abey is:pr is:merged -user:chanitha-abey`). Stars are
 summed over public repositories that are not forks.
 
 ### Private contributions

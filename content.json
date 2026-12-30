@@ -1,6 +1,6 @@
 {
   "site": "https://chanitha.com",
-  "login": "ChanithaAbey",
+  "login": "chanitha-abey",
   "hero": {
     "name": "Chanitha Abeygunawardena",
     "line": "Software engineering undergraduate and co-founder of Opti5 Labs",
@@ -89,12 +89,12 @@
         "name": "AI Agent for Stock Prediction",
         "category": "Finance · LLM agent",
         "line": "Links a year of prices for 10,000+ equities to the news, then writes a Buy, Sell or Hold summary with Llama 3.",
-        "repo": "ChanithaAbey/AI-Agent-for-Stock-Prediction",
+        "repo": "chanitha-abey/AI-Agent-for-Stock-Prediction",
         "mark": "scales",
         "links": [
           {
             "kind": "github",
-            "href": "https://github.com/ChanithaAbey/AI-Agent-for-Stock-Prediction"
+            "href": "https://github.com/chanitha-abey/AI-Agent-for-Stock-Prediction"
           }
         ]
       },
@@ -135,12 +135,12 @@
         "name": "GymBro",
         "category": "Computer vision",
         "line": "Checks bicep-curl form with YOLOv8 pose and OpenCV: 91% accuracy on 380+ reps across 4 camera angles.",
-        "repo": "ChanithaAbey/GymBro",
+        "repo": "chanitha-abey/GymBro",
         "mark": "halteres",
         "links": [
           {
             "kind": "github",
-            "href": "https://github.com/ChanithaAbey/GymBro"
+            "href": "https://github.com/chanitha-abey/GymBro"
           }
         ]
       },
@@ -149,12 +149,12 @@
         "name": "ICC T20 World Cup Predictor",
         "category": "Machine learning · Cricket",
         "line": "Predicted the 2026 tournament from historical T20I data: the winner, 3 of 4 semi-finalists and 73% of group-stage results.",
-        "repo": "ChanithaAbey/ICC-Mens-T20-World-Cup-Predictor",
+        "repo": "chanitha-abey/ICC-Mens-T20-World-Cup-Predictor",
         "mark": "cup",
         "links": [
           {
             "kind": "github",
-            "href": "https://github.com/ChanithaAbey/ICC-Mens-T20-World-Cup-Predictor"
+            "href": "https://github.com/chanitha-abey/ICC-Mens-T20-World-Cup-Predictor"
           }
         ]
       },
@@ -163,13 +163,13 @@
         "name": "TopGun Infinite",
         "category": "Game · Pygame",
         "line": "A retro aerial shooter: dodge the missiles, three difficulty levels, sound effects and a saved high score.",
-        "repo": "ChanithaAbey/TopGun-Infinite-Game",
+        "repo": "chanitha-abey/TopGun-Infinite-Game",
         "language": "Python",
         "mark": "wings",
         "links": [
           {
             "kind": "github",
-            "href": "https://github.com/ChanithaAbey/TopGun-Infinite-Game"
+            "href": "https://github.com/chanitha-abey/TopGun-Infinite-Game"
           }
         ]
       },
