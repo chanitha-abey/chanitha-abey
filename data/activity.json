@@ -1,8 +1,8 @@
 {
- "total": 1181,
+ "total": 1360,
  "year": 2026,
- "thisYear": 1180,
- "streak": 74,
+ "thisYear": 1359,
+ "streak": 75,
  "publicRepos": 20,
  "stars": 65,
  "mergedPRs": 25,
@@ -49,17 +49,17 @@
   20,
   12,
   2,
-  40,
-  34,
-  30,
-  27,
-  43,
-  44,
+  52,
+  57,
+  65,
+  59,
+  64,
+  92,
   50,
   137,
   111,
   174,
-  52
+  60
  ],
  "repos": {
   "Ilakiancs/OptiLearn": {
@@ -94,8 +94,8 @@
   },
   "lballabio/QuantLib": {
    "language": "C++",
-   "stars": 7987,
-   "forks": 2469
+   "stars": 7991,
+   "forks": 2470
   }
  }
 }
